@@ -20,6 +20,19 @@ docker run --rm -it -p 6733:6733 fleetapi
 The server will be available at `http://localhost:6733`, using the simulator default port.
 
 
+
+## Running the tests
+
+To run the tests, execute:
+
+```shell
+go test -timeout 30s -coverprofile=coverage.out fleetapi/fleetapi
+```
+
+Coverage as of this commit is 95.1% of statements.
+
+
+
 ## Architecture Overview
 
 The code is organized in the `fleetapi` package, which contains handlers for processing device stats and heartbeats.
